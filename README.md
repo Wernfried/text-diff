@@ -1,7 +1,7 @@
 # TextDiff
 ## JavaScript diff library with support for visual, HTML-formatted output
 
-This repository contains the diff functionality of the [google-diff-match-patch library](http://code.google.com/p/google-diff-match-patch/) by Neil Fraser, turned into a node module which is suitable for `require`ing into projects.
+Fork of [text-diff](https://www.npmjs.com/package/text-diff) to provide ESM exports
 
 ## [Demo](http://neil.fraser.name/software/diff_match_patch/svn/trunk/demos/demo_diff.html)
 
